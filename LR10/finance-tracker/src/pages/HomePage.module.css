@@ -1,0 +1,25 @@
+.page { display: flex; flex-direction: column; gap: 28px; }
+.heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.eyebrow { margin: 0 0 8px; color: var(--color-primary); font-size: 10px; font-weight: 800; letter-spacing: 1.5px; }
+.heading h1 { margin: 0; font-size: clamp(26px, 4vw, 34px); letter-spacing: -1.2px; }
+.subtitle { margin: 8px 0 0; color: var(--color-muted); font-size: 14px; }
+.primaryButton { display: inline-flex; align-items: center; justify-content: center; padding: 13px 18px; color: white; background: var(--color-primary); border-radius: 11px; font-size: 13px; font-weight: 700; box-shadow: 0 6px 15px #6258e82b; }
+.primaryButton:hover { background: var(--color-primary-dark); }
+.summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.summaryCard { display: flex; flex-direction: column; gap: 11px; min-height: 142px; padding: 22px; background: white; border: 1px solid var(--color-border); border-radius: var(--radius-md); box-shadow: var(--shadow-card); }
+.summaryCard span { color: var(--color-muted); font-size: 13px; }
+.summaryCard strong { font-size: clamp(20px, 2.5vw, 27px); letter-spacing: -.7px; }
+.summaryCard small { color: #9aa2b3; font-size: 11px; }
+.incomeCard strong { color: var(--color-income); }
+.expenseCard strong { color: var(--color-expense); }
+.panel { padding: 24px 26px; background: white; border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); }
+.panelHeading { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 20px; }
+.panelHeading h2 { margin: 0; font-size: 18px; }
+.panelHeading p { margin: 6px 0 0; color: var(--color-muted); font-size: 12px; }
+.count { padding: 7px 10px; color: var(--color-primary); background: #f1f0ff; border-radius: 8px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+@media (max-width: 700px) {
+  .heading { align-items: flex-start; flex-direction: column; }
+  .summary { grid-template-columns: 1fr; gap: 10px; }
+  .summaryCard { min-height: auto; padding: 17px; gap: 7px; }
+  .panel { padding: 18px 14px; }
+}

@@ -1,0 +1,15 @@
+.filters { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.filters select, .range input, .search { min-height: 42px; padding: 0 12px; color: #566078; background: white; border: 1px solid var(--color-border); border-radius: 10px; font-size: 12px; }
+.filters select { flex: 1 1 130px; }
+.search { display: flex; align-items: center; gap: 8px; flex: 2 1 220px; }
+.search span { font-size: 20px; color: var(--color-muted); }
+.search input { width: 100%; min-width: 0; border: 0; outline: 0; background: transparent; font-size: 12px; }
+.range { display: flex; align-items: center; gap: 6px; }
+.range input { width: 88px; }
+.error { flex-basis: 100%; margin: 0; color: var(--color-expense); font-size: 12px; }
+@media (max-width: 600px) {
+  .filters { display: grid; grid-template-columns: 1fr 1fr; }
+  .search { grid-column: 1 / -1; }
+  .range { grid-column: 1 / -1; }
+  .range input { flex: 1; width: 0; }
+}
